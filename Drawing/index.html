@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Drawing Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h2>Drawing Application</h2>
+
+        <div class="tools">
+
+            <label>Shape:</label>
+            <select id="shape">
+                <option value="line">Line</option>
+                <option value="rectangle">Rectangle</option>
+                <option value="circle">Circle</option>
+                <option value="eraser">Eraser</option>
+            </select>
+
+            <label>Color:</label>
+            <input type="color" id="color" value="#000000">
+
+            <label>Line Width:</label>
+            <select id="width">
+                <option value="2">2</option>
+                <option value="5">5</option>
+                <option value="8">8</option>
+                <option value="12">12</option>
+            </select>
+
+            <button onclick="clearCanvas()">Clear Canvas</button>
+
+        </div>
+
+        <canvas id="canvas" width="800" height="450"></canvas>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
